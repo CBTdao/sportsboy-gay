@@ -214,6 +214,28 @@
       ]
     },
     {
+      "source": "/novel/2026-12-01-ch6",
+      "destination": "/age-check?next=/novel/2026-12-01-ch6",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/novel/2026-12-01-ch7",
+      "destination": "/age-check?next=/novel/2026-12-01-ch7",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
       "source": "/vn",
       "destination": "/age-check?next=/vn",
       "permanent": false,
@@ -293,6 +315,28 @@
     {
       "source": "/vn/2026-12-01-scene7",
       "destination": "/age-check?next=/vn/2026-12-01-scene7",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/vn/2026-12-01-scene8",
+      "destination": "/age-check?next=/vn/2026-12-01-scene8",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/vn/2026-12-01-scene9",
+      "destination": "/age-check?next=/vn/2026-12-01-scene9",
       "permanent": false,
       "missing": [
         {
