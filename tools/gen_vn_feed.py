@@ -170,7 +170,9 @@ __CARDS__
     </div>
     <a class="sub-back" href="/vn">__BACK__</a>
   </div>
-</main>
+
+    <div data-sb-subscribe data-lang="__SUBLANG__" data-source="vn-subscribe" data-rss="__SUBRSS__" data-privacy="__SUBPRIVACY__"></div>
+  </main>
 <script>
 (function(){
   var btn=document.getElementById('copyBtn');
@@ -181,6 +183,7 @@ __CARDS__
   btn.addEventListener('click',function(){if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(url).then(done,function(){fallback();});}else{fallback();}});
 })();
 </script>
+  <script src="/assets/js/subscribe.js"></script>
 </body>
 </html>"""
 
@@ -211,7 +214,10 @@ def build_subscribe(lang, items):
             .replace("__FEEDURL__", feed_url)
             .replace("__FEEDLYURL__", feedly_url)
             .replace("__CANON__", canon)
-            .replace("__CARDS__", "\n".join(cards)))
+            .replace("__CARDS__", "\n".join(cards))
+            .replace("__SUBLANG__", {"zh": "zh-CN", "en": "en", "ja": "ja", "ko": "ko"}[lang])
+            .replace("__SUBRSS__", "/vn/subscribe" if lang == "zh" else "/%s/vn/subscribe" % lang)
+            .replace("__SUBPRIVACY__", "/privacy" if lang == "zh" else "/%s/privacy" % lang))
 
 
 def main():
