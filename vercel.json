@@ -476,6 +476,28 @@
           "key": "sb_age_verified"
         }
       ]
+    },
+    {
+      "source": "/novel/2026-12-23-ch14",
+      "destination": "/age-check?next=/novel/2026-12-23-ch14",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/vn/2026-12-23-scene16",
+      "destination": "/age-check?next=/vn/2026-12-23-scene16",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
     }
   ]
 }
