@@ -630,6 +630,28 @@
           "key": "sb_age_verified"
         }
       ]
+    },
+    {
+      "source": "/novel/2026-12-30-ch21",
+      "destination": "/age-check?next=/novel/2026-12-30-ch21",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/vn/2026-12-30-scene23",
+      "destination": "/age-check?next=/vn/2026-12-30-scene23",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
     }
   ]
 }
