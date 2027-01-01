@@ -674,6 +674,28 @@
           "key": "sb_age_verified"
         }
       ]
+    },
+    {
+      "source": "/novel/2027-01-01-ch23",
+      "destination": "/age-check?next=/novel/2027-01-01-ch23",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
+    },
+    {
+      "source": "/vn/2027-01-01-scene25",
+      "destination": "/age-check?next=/vn/2027-01-01-scene25",
+      "permanent": false,
+      "missing": [
+        {
+          "type": "cookie",
+          "key": "sb_age_verified"
+        }
+      ]
     }
   ]
 }
